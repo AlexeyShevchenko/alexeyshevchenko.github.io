@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "PJVLDB56N4.com.wooffamily.holyspots",
+        "paths": ["/cities/*", "/spots/*", "/routes/*", "/events/*"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.wooffamily.holyspots",
+      "sha256_cert_fingerprints": [
+        "B9:48:F8:BC:97:D7:53:C9:A1:F6:12:9F:E4:32:07:90:3F:07:C5:5A:81:11:4E:50:65:4C:D7:89:D6:EA:38:EC",
+        "AF:99:CF:52:EA:76:E7:D1:ED:5A:59:49:22:2D:DB:33:C3:E1:0E:1C:6A:5A:99:68:26:54:72:26:E6:29:23:D0"
+      ]
+    }
+  }
+]
