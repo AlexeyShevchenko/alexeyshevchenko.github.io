@@ -11,3 +11,4 @@ Supported app paths:
 - `/spots/*`
 - `/routes/*`
 - `/events/*`
+- `/personalities/*`
